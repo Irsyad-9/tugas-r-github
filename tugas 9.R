@@ -4,3 +4,6 @@ a
 
 b = a*x
 b
+
+c = c+b
+c
